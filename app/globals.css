@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    font-family: var(--font-cairo), system-ui, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-dial {
+  font-family: var(--font-archivo), sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-dial-mono {
+  font-family: var(--font-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Matte black tactical polycarbonate body */
+.walkie-chassis {
+  background-color: #1b1c1f;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.07) 0%, transparent 55%),
+    repeating-radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(0, 0, 0, 0.02) 1px,
+      transparent 2px
+    ),
+    linear-gradient(165deg, #27292e 0%, #1c1d21 35%, #141518 85%, #0d0e10 100%);
+}
+
+/* Rubberized side grip texture */
+.rubber-grip {
+  background-color: #141517;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.04) 0px,
+    rgba(255, 255, 255, 0.04) 2px,
+    rgba(0, 0, 0, 0.45) 2px,
+    rgba(0, 0, 0, 0.45) 5px
+  );
+}
+
+/* Tactical front speaker grille */
+.walkie-speaker {
+  background-color: #0d0e10;
+  background-image:
+    radial-gradient(circle at center, #050506 46%, transparent 52%),
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.06) 52%, transparent 58%);
+  background-size: 7px 7px;
+  background-position: 0 0, 0.5px 0.7px;
+}
+
+/* Backlit monochrome tactical LCD texture */
+.lcd-pixel-grid {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 3px 3px;
+}
+
+/* Matte black knurled rotary knob */
+.tactical-knob-knurl {
+  background: repeating-conic-gradient(
+    from 0deg,
+    #111214 0deg 4deg,
+    #2d3036 4deg 8deg
+  );
+}
+
+.tactical-knob-face {
+  background: conic-gradient(
+    from 30deg,
+    #1c1e22 0deg,
+    #35383f 60deg,
+    #18191c 140deg,
+    #2f3238 220deg,
+    #16171a 300deg,
+    #1c1e22 360deg
+  );
+}
