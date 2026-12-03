@@ -45,7 +45,9 @@ export default function PoliceWalkieTalkie({
       pttPressed,
     });
   }, [powerOn, volume, activeChannel, pttPressed]);
-
+useEffect(() => {
+    walkieAudio.syncChannels(channels);
+  }, [channels]);
   // Keep activeChannel synced if user edits channel name/code in settings
   const resolvedActiveChannel = activeChannel
     ? channels.find((c) => c.id === activeChannel.id) ?? null
